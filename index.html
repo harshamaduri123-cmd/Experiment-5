@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Enrollment Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Online Course Enrollment System</h1>
+        <p>Student Enrollment Dashboard</p>
+    </header>
+
+    <main>
+        <section class="controls">
+            <label for="department">Select Department:</label>
+            <select id="department">
+                <option value="All">All Departments</option>
+                <option value="CSE">CSE</option>
+                <option value="IT">IT</option>
+            </select>
+
+            <label for="course">Select Course:</label>
+            <select id="course">
+                <option value="JavaScript">JavaScript</option>
+                <option value="React JS">React JS</option>
+                <option value="Python">Python</option>
+            </select>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <h2 id="totalStudents">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Enrolled Students</h3>
+                <h2 id="enrolledCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Selected Course</h3>
+                <h2 id="courseCount">0</h2>
+            </div>
+        </section>
+
+        <section class="output">
+            <h2>Student Records</h2>
+            <div id="studentRecords"></div>
+
+            <h2>Student Names</h2>
+            <p id="studentNames"></p>
+
+            <h2>Course Enrollment Details</h2>
+            <p id="courseStudents"></p>
+            <p id="courseTotal"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Online Course Enrollment System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
